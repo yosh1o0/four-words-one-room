@@ -8,7 +8,8 @@ under the competition's 140-character gate, identical on every run."""
 from os import environ
 from pathlib import Path
 
-SENTENCE = "That baby looks old."
+WORDS = ("That", "baby", "looks", "old.")
+SENTENCE = " ".join(WORDS)
 
 
 def write_entry() -> Path:
